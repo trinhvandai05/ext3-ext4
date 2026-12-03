@@ -14,6 +14,9 @@ Lịch sử -> Tại sao cần ext -> ext3 giải quyết bài toán gì? -> ext
 
 # Phần 2: Triển khai sử dụng API để đọc metadata, inode/extent, block của tệp
 ## 2.1: Sử dụng sẵn API của linux để đọc metadata, inode/extent, block của tệp
+
+metadata sử dụng api stat() (.size, .ino, .)
+
 ## 2.2: Tự dựng lại API tính từ thời điểm có ext2 và cần ext3
 Trong code sử dụng sẵn API thì có 3 API quan trọng cần dựng lại để hiểu rõ vấn đề là stat(), statvfs() và ioclt()&FS_IOC_FIEMAP 
 ### 2.2.1: stat()
@@ -21,4 +24,7 @@ input: path của file
 
 các trả về: size, inode, uid, gid, mode, link, mtime 
 
+## 2.3: Benchmark
+So sánh giữa properties của linux với đầu ra của chương trình mô phỏng  
+Nếu đúng thì so sánh tốc độ ....
 
