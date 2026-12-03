@@ -1,6 +1,6 @@
 Trịnh Văn Đại - 20233298
 
-Trần Đức Hoàng - MSSV  
+Trần Đức Hoàng - 20233415 
 
 Đề tài 16: Tìm hiểu ext3/ext4 trên Linux và xây dựng chương trình dùng API để đọc metadata, inode/extent và vị trí block của file
 
@@ -28,3 +28,5 @@ các trả về: size, inode, uid, gid, mode, link, mtime
 So sánh giữa properties của linux với đầu ra của chương trình mô phỏng  
 Nếu đúng thì so sánh tốc độ ....
 
+# 3: Mở rộng các vấn đề
+Phân mảnh
